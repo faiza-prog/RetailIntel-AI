@@ -2,6 +2,13 @@
 
 ## Customer Intelligence & Sales Forecasting System
 
+## Live Application
+
+[Launch RetailIntel AI Dashboard](https://retailintel-ai-faiza.streamlit.app)
+
+Explore interactive retail analytics, customer segmentation,
+sales forecasting, and machine learning model evaluation.
+
 An end-to-end Data Science and Machine Learning project
 designed to analyze real-world retail transactions,
 understand customer purchasing behaviour, identify
